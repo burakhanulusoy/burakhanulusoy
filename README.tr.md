@@ -1,57 +1,59 @@
-<a href="https://github.com/burakhanulusoy" title="View profile in English"><img align="right" height="25" alt="English" src="https://custom-icon-badges.demolab.com/badge/English-1D5965?style=flat&logo=globe&logoColor=white" /></a>
+<div align="right">
+<a href="https://github.com/burakhanulusoy" title="View profile in English"><img height="25" alt="English" src="https://custom-icon-badges.demolab.com/badge/English-1D5965?style=flat&logo=globe&logoColor=white" /></a>
+</div>
+
+<div align="center">
 
 # Burak Han Ulusoy
 
-**Backend Geliştirme &nbsp; · &nbsp; Gerçek Zamanlı Sistemler &nbsp; · &nbsp; Uygulamalı Yapay Zekâ**<br>
-Bilgisayar Mühendisliği son sınıf öğrencisi &nbsp; · &nbsp; Ankara, Türkiye
+**Bilgisayar Mühendisliği Son Sınıf Öğrencisi**<br>
+Ankara, Türkiye
 
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-203F60?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/burak-han-ulusoy-21378126b)
-[![E-posta](https://img.shields.io/badge/E--posta-394D65?style=for-the-badge&logo=gmail&logoColor=white)](mailto:burakhanulusoy18@gmail.com)
-
-[Öne çıkanlar](#profil-one-cikanlar) &nbsp; · &nbsp; [Yetkinlikler](#teknik-yetkinlikler) &nbsp; · &nbsp; [Etkinlik](#profil-etkinlik) &nbsp; · &nbsp; [İletişim](#contact)
+</div>
 
 ## Hakkımda
 
-**Backend servisleri ve gerçek zamanlı web uygulamaları** geliştiriyorum. API tasarımı, ilişkisel veri modelleme ve tarayıcılar arası iletişim üzerine çalışıyorum. Sunucu tarafında ağırlıklı olarak C# ve SQL, kullanıcı arayüzlerinde Angular ve Blazor kullanıyorum.
+Kullanıcıların işlerini kolaylaştıran ve değişen ihtiyaçlara uyum sağlayabilen uygulamalar geliştiriyorum. İhtiyaç analizinden veri modeline, API tasarımından kullanıcı arayüzüne kadar geliştirme sürecinin tamamında çalışıyorum. ERP projelerinde de deneyimim var.
 
-Gerçek zamanlı sistemlerde özellikle **veri tutarlılığıyla** ilgileniyorum. Görüntülü toplantılarda geciken veya kaybolan bildirimleri telafi etmek için bir Hangfire görevi yazdım. Bu görev, on dakikada bir veritabanındaki kayıtları LiveKit’teki aktif odalarla karşılaştırıyor ve katılımcıların bağlantı durumlarını düzeltiyor. Yeni katılan birini yanlışlıkla çevrimdışı göstermemek için son 30 saniyede gerçekleşen değişiklikleri bu kontrolün dışında tuttum.
+Sunucu tarafında **C# ve .NET**, veri yönetiminde SQL kullanıyorum. Ön yüz geliştirmede ağırlıklı olarak **JavaScript, Angular ve Bootstrap** ile çalışıyorum. Şu anda **React** öğreniyorum.
 
-**Yetkilendirme ve sistem izleme** üzerine de çalışıyorum. Bir yayın platformunda, erişim belirtecindeki güvenlik damgasını her istekte kullanıcının güncel kaydıyla karşılaştırdım. Böylece rol değişiklikleri bir sonraki istekte geçerli oluyor. MediatR üzerinden geçen isteklerin sürelerini ölçüp yavaş veya başarısız işlemleri incelemek için kayda aldım.
+**Temiz kod ve sağlam altyapı** için iş kurallarını arayüzden ve veri erişiminden ayrı tutuyorum. Kodun ekip arkadaşlarım tarafından kolayca anlaşılabilmesine, test edilebilmesine ve zaman içinde geliştirilebilmesine önem veriyorum.
 
-<a name="profil-one-cikanlar"></a>
+Farklı çözüm yollarını değerlendirmek için yapay zekâ desteğinden yararlanıyorum. İş mantığını ve veri akışını doğrudan kontrol etmem gereken bölümlerde kodu kendim yazıyorum. Yeni fikirleri hızla prototipe dönüştürmek için **vibe coding** alanında da kendimi geliştiriyorum.
+
+Mesleki hedefim, kurumsal yazılım ekiplerinde sorumluluk alarak **yazılım mimarisi ve sistem tasarımı** alanlarında derinleşmek. Kullanıcı sayısı ve veri hacmi arttıkça mimari kararların performansa ve bakım maliyetine etkisini ölçmeyi ve bu bulgularla sistemleri iyileştirmeyi hedefliyorum.
+
+## Çalışma Alanları
+
+<table>
+  <tr>
+    <th align="left" width="34%">Full Stack Geliştirme</th>
+    <td width="66%">Kullanıcı arayüzleri, API tasarımı, veri modelleme ve ödeme entegrasyonları</td>
+  </tr>
+  <tr>
+    <th align="left" width="34%">Gerçek Zamanlı Sistemler</th>
+    <td width="66%">Anlık mesajlaşma, sesli ve görüntülü görüşmeler, bağlantı durumlarının yönetimi</td>
+  </tr>
+  <tr>
+    <th align="left" width="34%">Uygulamalı Yapay Zekâ</th>
+    <td width="66%">Sesli asistanlar, çok dilli içerik analizi ve uygulamaya uygun model seçimi</td>
+  </tr>
+</table>
 
 ## Öne Çıkanlar
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <strong>API mimarisi</strong>
-      <p>N katmanlı mimariyle API, iş mantığı ve veri erişimi katmanlarının sorumluluklarını ayırdım. Başka bir API’de CQRS ve MediatR kullanarak veri okuyan sorguları ve değişiklik yapan komutları farklı işleyicilere yönlendirdim.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Veri analizi</strong>
-      <p>SQL Server ve Dapper ile <strong>1,5 milyon simüle edilmiş e-ticaret kaydını</strong> analiz ettim. Rapor ekranı için aylık geliri, kategori bazında satışları ve müşteri sıralamalarını SQL sorgularıyla hesapladım.</p>
-    </td>
+    <td width="50%" valign="top"><strong>API mimarisi ve hata yönetimi</strong><p>Uygulama katmanında işlem sonuçlarını, hata türlerini ve doğrulama mesajlarını <code>BaseResult&lt;T&gt;</code> ile standartlaştırdım. API katmanında bu sonuçları tek bir noktada HTTP yanıtlarına dönüştürdüm. Böylece iş mantığını HTTP ayrıntılarından ayırdım ve istemciler için tutarlı bir yanıt sözleşmesi oluşturdum.</p></td>
+    <td width="50%" valign="top"><strong>Veri erişimi ve analiz</strong><p>İlişkili verileri yönetirken ve değişiklikleri izlerken <strong>EF Core</strong> kullanıyorum. Raporlama sorgularında SQL’i doğrudan kontrol etmek istediğimde <strong>Dapper</strong> tercih ediyorum. Bu yaklaşımla 1,5 milyon simüle edilmiş e-ticaret kaydını analiz ettim.</p></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <strong>Gerçek zamanlı iletişim</strong>
-      <p>Mesajlaşma, okundu bilgisi ve çağrı sinyalleri için SignalR, tarayıcılar arasında ses ve görüntü aktarımı için WebRTC kullandım. Çevrimiçi durumunu yalnızca kullanıcının arkadaşlarıyla paylaştım.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Ödeme sistemleri</strong>
-      <p>iyzico’nun 3D Secure ödeme akışını entegre ettim. Ödeme onaylanana kadar siparişi beklemede tuttum. Hataların hangi aşamada oluştuğunu izleyebilmek için sipariş numarasını işlem kayıtlarına ekledim.</p>
-    </td>
+    <td width="50%" valign="top"><strong>Gerçek zamanlı iletişim</strong><p>Tarayıcılar arası sesli ve görüntülü görüşmelerde <strong>WebRTC</strong> kullandım. <strong>ATRIA</strong>’da toplantı odalarını <strong>LiveKit</strong> ile yönettim ve katılımcıların durumunu <strong>SignalR</strong> ile istemcilere ilettim. Kaçırılan bildirimleri telafi etmek için veritabanı kayıtlarını on dakikada bir aktif odalarla karşılaştıran bir <strong>Hangfire</strong> görevi yazdım.</p></td>
+    <td width="50%" valign="top"><strong>PayTR ve iyzico entegrasyonları</strong><p>Ödeme sistemlerinde öncelikli olarak <strong>PayTR</strong> ile çalışıyorum. Ayrıca iyzico’nun 3D Secure ödeme akışını entegre ettim. Ödeme onaylanana kadar siparişi beklemede tutuyor, hataları sipariş numarası üzerinden takip ediyorum.</p></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <strong>Yapay zekâ uygulamaları</strong>
-      <p>Yazıları cümlelere ayırıp Hugging Face üzerinden çok dilli bir modelle analiz ettim. İnceleme ekranında en yüksek risk puanını ve bu puanı alan cümleden bir kesiti gösterdim.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Web uygulamaları</strong>
-      <p>Angular ile bir katalog yönetim arayüzü geliştirdim. API, ürünlerle kategorilerini tek istekte döndürüyor. Arayüzde ürün listesinin güncel durumunu Angular Signals ile yönettim.</p>
-    </td>
+    <td width="50%" valign="top"><strong>Yapay zekâ entegrasyonları</strong><p>Sesli iletişimde yanıt süresini, içerik denetiminde dil desteğini ve doğruluğu önceliklendiriyorum. Kullanım amacına, maliyete ve veri gizliliği gereksinimlerine göre uygun modeli seçip uygulamaya entegre ediyorum.</p></td>
+    <td width="50%" valign="top"><strong>Sistem tasarımı ve teknoloji seçimi</strong><p>Web ve mobil çözümleri değerlendirirken kullanıcının çalışma koşullarını, çevrimdışı erişim ihtiyacını ve cihaz özelliklerini dikkate alıyorum. Teknoloji seçerken ekibin deneyimini ve uzun vadeli bakım maliyetini de hesaba katıyorum.</p></td>
   </tr>
 </table>
 
@@ -74,7 +76,7 @@ Gerçek zamanlı sistemlerde özellikle **veri tutarlılığıyla** ilgileniyoru
   </tr>
   <tr>
     <td width="34%">
-      <strong>Backend ve API</strong><br>
+      <strong>Sunucu tarafı ve API</strong><br>
       <sub>Servis tasarımı ve API sözleşmeleri</sub>
     </td>
     <td width="66%">
@@ -87,7 +89,7 @@ Gerçek zamanlı sistemlerde özellikle **veri tutarlılığıyla** ilgileniyoru
   <tr>
     <td width="34%">
       <strong>Yazılım mimarisi</strong><br>
-      <sub>Katmanlar, komutlar ve sorgular</sub>
+      <sub>Katmanlar ve sorumluluklar</sub>
     </td>
     <td width="66%">
       <img height="22" alt="N-Tier Architecture" src="https://custom-icon-badges.demolab.com/badge/N--Tier_Architecture-394D65?style=flat-square&logo=stack&logoColor=white" />
@@ -172,8 +174,8 @@ Gerçek zamanlı sistemlerde özellikle **veri tutarlılığıyla** ilgileniyoru
   </tr>
   <tr>
     <td width="34%">
-      <strong>Web arayüzleri</strong><br>
-      <sub>İstemci uygulamaları ve paneller</sub>
+      <strong>Ön yüz geliştirme</strong><br>
+      <sub>Web arayüzleri ve yönetim panelleri</sub>
     </td>
     <td width="66%">
       <img height="22" alt="Angular" src="https://img.shields.io/badge/Angular-203F60?style=flat-square&logo=angular&logoColor=white" />
@@ -256,10 +258,18 @@ Gerçek zamanlı sistemlerde özellikle **veri tutarlılığıyla** ilgileniyoru
   <img width="100%" src="https://raw.githubusercontent.com/burakhanulusoy/burakhanulusoy/output/github-contribution-grid-snake.svg" alt="GitHub katkı takvimimdeki yılan animasyonu" />
 </picture>
 
-<a name="contact"></a>
+<div align="center">
 
 ## İletişim
 
-API tasarımı, veri yönetimi ve gerçek zamanlı iletişim üzerine çalışan ekiplerde yazılım mühendisliği stajı yapmak istiyorum. Uygulamalı yapay zekâ alanında iş birliğine de açığım.
+Proje fikirleri, teknik konular ve iş birliği fırsatları için bana e-posta veya LinkedIn üzerinden ulaşabilirsiniz.
 
-[burakhanulusoy18@gmail.com](mailto:burakhanulusoy18@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/burak-han-ulusoy-21378126b) &nbsp; · &nbsp; [Başa dön ↑](#burak-han-ulusoy)
+<a href="mailto:burakhanulusoy18@gmail.com"><img height="32" alt="E-posta gönder" src="https://custom-icon-badges.demolab.com/badge/E--posta_g%C3%B6nder-1D5965?style=flat&logo=mail&logoColor=white" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/burak-han-ulusoy-21378126b"><img height="32" alt="LinkedIn profilim" src="https://custom-icon-badges.demolab.com/badge/LinkedIn_profilim-1A4A7A?style=flat&logo=linkedin-white&logoColor=white" /></a>
+
+[burakhanulusoy18@gmail.com](mailto:burakhanulusoy18@gmail.com)
+
+[Başa dön ↑](#burak-han-ulusoy)
+
+</div>

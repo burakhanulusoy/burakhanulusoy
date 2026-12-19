@@ -1,55 +1,59 @@
-<a href="https://github.com/burakhanulusoy/burakhanulusoy/blob/main/README.tr.md" title="Profili Türkçe görüntüle"><img align="right" height="25" alt="Türkçe" src="https://custom-icon-badges.demolab.com/badge/T%C3%BCrk%C3%A7e-1D5965?style=flat&logo=globe&logoColor=white" /></a>
+<div align="right">
+<a href="https://github.com/burakhanulusoy/burakhanulusoy/blob/main/README.tr.md" title="Profili Türkçe görüntüle"><img height="25" alt="Türkçe" src="https://custom-icon-badges.demolab.com/badge/T%C3%BCrk%C3%A7e-1D5965?style=flat&logo=globe&logoColor=white" /></a>
+</div>
+
+<div align="center">
 
 # Burak Han Ulusoy
 
-**Backend Engineering &nbsp; · &nbsp; Real-Time Systems &nbsp; · &nbsp; Applied AI**<br>
-Final-year Computer Engineering student &nbsp; · &nbsp; Ankara, Türkiye
+**Final-Year Computer Engineering Student**<br>
+Ankara, Türkiye
 
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-203F60?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/burak-han-ulusoy-21378126b)
-[![Email](https://img.shields.io/badge/Email-394D65?style=for-the-badge&logo=gmail&logoColor=white)](mailto:burakhanulusoy18@gmail.com)
-
-[Highlights](#engineering-highlights) &nbsp; · &nbsp; [Skills](#technical-skills) &nbsp; · &nbsp; [Activity](#github-activity) &nbsp; · &nbsp; [Contact](#contact)
+</div>
 
 ## About Me
 
-I build **backend services and real-time web applications**. My work spans API design, relational data modeling and browser-based communication. I use C# and SQL for most of my backend work, and Angular and Blazor for client applications.
+I build applications that simplify everyday work and adapt to changing user needs. My work spans requirements analysis, data modeling, API design and user interfaces. I also have experience with ERP projects.
 
-I’m particularly interested in **keeping systems consistent when events arrive late or go missing**. In a video meeting service, I added a Hangfire job that compares stored meeting and participant records with active LiveKit rooms every ten minutes. It corrects stale connection states and leaves recent changes alone for 30 seconds to avoid overwriting a join or leave event still in flight.
+I use **C# and .NET** for server-side development and SQL for data management. On the frontend, I primarily work with **JavaScript, Angular and Bootstrap**. I’m currently learning **React**.
 
-I also work on **authorization and observability**. In a publishing platform, I made role changes take effect on the next authenticated request by checking each token against the account’s current security stamp. A shared MediatR pipeline records request durations and flags slow or failed operations for investigation.
+I keep business rules separate from the user interface and data access layer. This helps me build a **reliable foundation** and write code that teammates can understand, test and extend.
+
+I use AI tools to explore different approaches and write the code myself when I need direct control over business logic and data flow. I’m also developing my **vibe coding** skills to turn early ideas into working prototypes.
+
+My goal is to take on more responsibility in enterprise software teams and deepen my understanding of **software architecture and systems design**. As applications grow, I want to measure how architectural choices affect performance and maintenance costs, then use those findings to improve the systems I build.
+
+## Areas of Focus
+
+<table>
+  <tr>
+    <th align="left" width="34%">Full Stack Development</th>
+    <td width="66%">User interfaces, API design, data modeling and payment integrations</td>
+  </tr>
+  <tr>
+    <th align="left" width="34%">Real-Time Systems</th>
+    <td width="66%">Instant messaging, voice and video calls, and connection state management</td>
+  </tr>
+  <tr>
+    <th align="left" width="34%">Applied AI</th>
+    <td width="66%">Voice assistants, multilingual content analysis and model selection</td>
+  </tr>
+</table>
 
 ## Engineering Highlights
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <strong>API Architecture</strong>
-      <p>I used N-tier architecture to separate HTTP endpoints, business rules and persistence. In a separate API, I used CQRS and MediatR to route commands and queries to separate handlers.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Data &amp; Analytics</strong>
-      <p>I used SQL Server and Dapper to analyze <strong>1.5 million simulated e-commerce records</strong>. SQL queries calculated monthly revenue, category totals and customer rankings for a dashboard.</p>
-    </td>
+    <td width="50%" valign="top"><strong>API architecture and error handling</strong><p>I standardized operation results, error types and validation messages with <code>BaseResult&lt;T&gt;</code>. A single mapping function in the API layer converts those results into HTTP responses. This keeps HTTP details out of the business logic and gives clients a consistent response format.</p></td>
+    <td width="50%" valign="top"><strong>Data access and analytics</strong><p>I use <strong>EF Core</strong> to manage relationships and track changes. For reports that require direct control over SQL, I use <strong>Dapper</strong>. I used this approach to analyze 1.5 million simulated e-commerce records.</p></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <strong>Real-Time Communication</strong>
-      <p>I used SignalR for chat, read receipts and call signaling. WebRTC carried audio and video between browsers. I restricted online status updates to each user’s friends.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Payments</strong>
-      <p>I integrated iyzico’s 3D Secure checkout and kept orders pending until payment completion succeeded. I logged the order reference at each stage to help diagnose failures.</p>
-    </td>
+    <td width="50%" valign="top"><strong>Real-time communication</strong><p>I used <strong>WebRTC</strong> for voice and video calls between browsers. In <strong>ATRIA</strong>, I managed meeting rooms with <strong>LiveKit</strong> and sent participant status updates via <strong>SignalR</strong>. To recover from missed events, I wrote a <strong>Hangfire</strong> job that checks database records against active rooms every ten minutes.</p></td>
+    <td width="50%" valign="top"><strong>PayTR and iyzico integrations</strong><p>I work primarily with <strong>PayTR</strong> for payment processing. I also integrated iyzico’s 3D Secure checkout. I keep orders pending until payment is confirmed and use order numbers to trace failures.</p></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <strong>Applied AI</strong>
-      <p>I split articles into sentences and scored them with a multilingual model from Hugging Face. The review screen shows the highest risk score and an excerpt from the sentence that triggered it.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Web Applications</strong>
-      <p>I built an Angular interface for catalog management. The API returns products with their categories in a single request, and the interface uses signals to track the product list.</p>
-    </td>
+    <td width="50%" valign="top"><strong>AI integration</strong><p>I prioritize response time for voice interactions and language coverage and accuracy for content moderation. I select and integrate models based on the task, cost and data privacy requirements.</p></td>
+    <td width="50%" valign="top"><strong>System design and technology selection</strong><p>When evaluating web and mobile solutions, I consider where people will use the application, whether they need offline access and which device features matter. Team experience and long-term maintenance costs also guide my choices.</p></td>
   </tr>
 </table>
 
@@ -252,8 +256,18 @@ I also work on **authorization and observability**. In a publishing platform, I 
   <img width="100%" src="https://raw.githubusercontent.com/burakhanulusoy/burakhanulusoy/output/github-contribution-grid-snake.svg" alt="Snake animation on my GitHub contribution calendar" />
 </picture>
 
+<div align="center">
+
 ## Contact
 
-I’m looking for a software engineering internship with a team building APIs, data platforms or real-time applications. I also welcome opportunities to collaborate on applied AI.
+You can reach me by email or on LinkedIn to discuss project ideas, technical questions or opportunities to collaborate.
 
-[burakhanulusoy18@gmail.com](mailto:burakhanulusoy18@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/burak-han-ulusoy-21378126b) &nbsp; · &nbsp; [Back to top ↑](#burak-han-ulusoy)
+<a href="mailto:burakhanulusoy18@gmail.com"><img height="32" alt="Send email" src="https://custom-icon-badges.demolab.com/badge/Send_email-1D5965?style=flat&logo=mail&logoColor=white" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/burak-han-ulusoy-21378126b"><img height="32" alt="LinkedIn profile" src="https://custom-icon-badges.demolab.com/badge/LinkedIn_profile-1A4A7A?style=flat&logo=linkedin-white&logoColor=white" /></a>
+
+[burakhanulusoy18@gmail.com](mailto:burakhanulusoy18@gmail.com)
+
+[Back to top ↑](#burak-han-ulusoy)
+
+</div>
